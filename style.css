@@ -1,0 +1,240 @@
+html, body {
+  margin: 0;
+  padding: 0;
+  overflow-x: hidden; /* remove a barra de rolagem lateral */
+}
+/* reset */
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+.container {
+  display: flex;
+  align-items: center;
+  justify-content: space-around;  
+}
+
+header {
+  position: absolute; /* fica em cima da section */
+  top: 0;
+  left: 0;
+  width: 100%;
+  padding: 20px 40px;
+  z-index: 1000;
+  font-family: "Josefin Sans", sans-serif;
+}
+
+.nav-list ul {
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+}
+
+ li {list-style-type: none; padding: 10px;}
+a { text-decoration: none; color: white;}
+
+.section-one {
+  height: 100vh;
+  background-image: url('images/desktop/image-hero.jpg');
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  display: flex;
+  align-items: center;
+  padding: 0 40px;
+}
+
+.section-one h1 {
+  max-width: 500px;
+  text-transform: uppercase;
+  line-height: 1.2;
+  padding: 30px;
+  margin: 6rem;
+
+}
+
+h1 {
+  font-weight: 200;
+  font-size: 3rem;
+  color: white;
+  border: 2px solid white;
+  font-family: "Josefin Sans", sans-serif;
+  font-optical-sizing: auto;
+  
+  font-style: normal;
+}
+
+.section-principal {
+  display: flex;
+  align-items: center;
+  font-family: "Josefin Sans", sans-serif;
+  margin: 12rem;
+  position: relative;
+  width: 100%;
+
+}
+
+.card > h2 {
+  font-weight: 310;
+  font-size: 2rem;
+  margin-bottom: 20px;
+  text-transform: uppercase;
+}
+
+.card > p {
+  color:  hsl(0, 1%, 58%);
+  width: 100%;
+  text-align: justify;
+}
+
+.section-creations > h2{
+   font-family: "Alata", sans-serif;
+   font-weight: 100;
+   font-size: 2rem;
+   text-transform: uppercase;
+  
+}
+
+button {
+    font-family: "Josefin Sans", sans-serif;
+    width: 120px;
+    padding: 10px;
+    border: none;
+    border: 2px solid black;
+    background-color: #fff;
+    cursor: pointer;
+}
+
+.card {
+  position: absolute;
+  width: 400px;
+  height: 350px;
+  bottom: -50px;
+  left: 35em; /* distância da esquerda */
+  background: rgb(255, 255, 255); /* fundo branco semi-transparente */
+  padding: 60px;
+  margin: 20px;
+}
+
+.card-img > p {
+  font-family: "Josefin Sans", sans-serif;
+  font-size: 35px;
+  text-transform: uppercase;
+  padding: 10px;
+  text-align: left;
+  width: 90%;
+  margin-bottom: 26px;
+  
+
+}
+
+.grid {
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+}
+
+.card-img {
+  text-align: center;
+}
+
+.images {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr); 
+  gap: 20px; /* espaço entre as imagens */
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 4rem;
+}
+
+
+
+.card-img {
+  position: relative; /* necessário para o <p> ficar sobre a img */
+  overflow: hidden; /* evita que o texto ultrapasse a imagem */
+
+}
+
+.card-img img {
+  width: 100%;
+  display: block;
+}
+
+.card-img p {
+  position: absolute;
+  bottom: 10px; /* distancia do rodapé da imagem */
+  left: 50%;
+  transform: translateX(-50%);
+  color: white;
+  font-weight: 200;
+  
+}
+
+
+footer {
+  background-color: #000;
+  color: #fff;
+  padding: 40px 20px;
+  font-family: 'Arial', sans-serif;
+}
+
+.footer-container {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  flex-wrap: wrap;
+  margin-bottom: 30px;
+}
+
+.navbar-ico {
+  display: flex;
+ align-items: center;
+  justify-content: space-around;
+} 
+
+.footer-icons img {
+  width: 150px;
+}
+
+.icons img {
+  width: 24px;
+  margin: 0 10px;
+  filter: brightness(0) invert(1);
+  transition: transform 0.3s;
+}
+
+.icons img:hover {
+  transform: scale(1.1);
+}
+
+
+.footer-nav ul {
+  list-style: none;
+  padding: 0;
+  margin-bottom: 15px;
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.footer-nav a {
+  color: #fff;
+  text-decoration: none;
+  font-size: 14px;
+  transition: color 0.3s;
+}
+
+.footer-nav a:hover {
+  color: #aaa;
+}
+
+.footer-nav p {
+  font-size: 12px;
+  color: #aaa;
+} 
+
+
+
+
